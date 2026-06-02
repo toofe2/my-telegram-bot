@@ -1,0 +1,5 @@
+telethon
+aiogram
+sqlalchemy
+python-socks[asyncio]
+sqlite3
